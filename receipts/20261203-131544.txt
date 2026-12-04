@@ -1,0 +1,12 @@
+=================================
+         Bro's Pizza
+=================================
+
+16" Pizza - REGULAR - Stuffed Crust
+   Toppings: Chicken, Parmesan
+   Extra Toppings: Parmesan - $22.65
+
+---------------------------------
+SUBTOTAL: $22.65
+TOTAL: $22.65
+=================================

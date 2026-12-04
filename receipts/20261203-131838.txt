@@ -1,0 +1,18 @@
+=================================
+         Bro's Pizza
+=================================
+
+12" Pizza - REGULAR
+   Toppings: Chicken, Bacon, Ricotta
+   Sides: Red Pepper - $17.50
+Large cola Drink - $3.00
+16" Pizza - THICK - Stuffed Crust
+   Toppings: Chicken, Meatball, Parmesan
+   Extra Toppings: Chicken, Meatball, Parmesan
+   Sides: Red Pepper - $28.65
+
+---------------------------------
+SUBTOTAL: $49.15
+DISCOUNT: -$4.91
+TOTAL: $44.24
+=================================
